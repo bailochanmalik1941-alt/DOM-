@@ -1,0 +1,41 @@
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background-color: black;
+    height: 200px;
+    width: 300px;
+
+}
+
+.box {
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    height: 40px;
+    width: 30px;
+    border: 2px solid;
+
+
+}
+
+.container2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background-color: black;
+    height: 200px;
+    width: 300px;
+}
+
+
+.box {
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    height: 40px;
+    width: 30px;
+    border: 2px solid;
+}
